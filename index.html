@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook – log in or sign up</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            width: 980px;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* Left side: Logo and text */
+        .left-box {
+            width: 500px;
+            padding-bottom: 60px;
+        }
+
+        .left-box img {
+            height: 106px;
+            margin: -28px;
+        }
+
+        .left-box h2 {
+            font-size: 28px;
+            font-weight: normal;
+            line-height: 32px;
+            margin-top: 20px;
+            color: #1c1e21;
+        }
+
+        /* Right side: Login form card */
+        .right-box {
+            width: 396px;
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .right-box input {
+            width: 100%;
+            height: 52px;
+            padding: 14px;
+            font-size: 17px;
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            outline: none;
+        }
+
+        .right-box input:focus {
+            border-color: #1877f2;
+            box-shadow: 0 0 0 2px #e7f3ff;
+        }
+
+        .login-btn {
+            width: 100%;
+            height: 48px;
+            background-color: #1877f2;
+            border: none;
+            border-radius: 6px;
+            color: #ffffff;
+            font-size: 20px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 16px;
+        }
+
+        .login-btn:hover {
+            background-color: #166fe5;
+        }
+
+        .forgot-link {
+            color: #1877f2;
+            font-size: 14px;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 20px;
+        }
+
+        .forgot-link:hover {
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #dadde1;
+            margin-bottom: 20px;
+        }
+
+        .create-btn {
+            background-color: #42b72a;
+            border: none;
+            border-radius: 6px;
+            color: #ffffff;
+            font-size: 17px;
+            font-weight: bold;
+            padding: 0 16px;
+            height: 48px;
+            cursor: pointer;
+        }
+
+        .create-btn:hover {
+            background-color: #36a420;
+        }
+
+        /* Responsive design for smaller screens */
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+                width: 100%;
+                align-items: center;
+                text-align: center;
+            }
+            .left-box {
+                width: 100%;
+                padding-bottom: 20px;
+            }
+            .left-box img {
+                margin: 0;
+            }
+            .left-box h2 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="left-box">
+            <img src="https://static.xx.fbcdn.net/rsrc.php/y1/r/4lO_eaRLKqF.svg" alt="Facebook Logo">
+            <h2>Facebook helps you connect and share with the people in your life.</h2>
+        </div>
+
+        <div class="right-box">
+            <form action="#">
+                <input type="text" placeholder="Email address or phone number" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="login-btn">Log In</button>
+                <a href="#" class="forgot-link">Forgotten password?</a>
+                <hr>
+                <button type="button" class="create-btn">Create new account</button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
